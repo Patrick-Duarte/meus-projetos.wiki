@@ -4,7 +4,7 @@
 ![Dash NETFLIX](https://user-images.githubusercontent.com/117997008/208165368-6ff8f1e1-7875-45f9-98d8-2fa72fc0558a.png)
 -4a96-85e4-089b8ca5247e.png)
 
-(https://user-images.githubusercontent.com/117997008/208165436-b18a2486-85ed-44cf-b9bf-818aebf944cf.png)
+![Dash NETFLIX](https://user-images.githubusercontent.com/117997008/208165436-b18a2486-85ed-44cf-b9bf-818aebf944cf.png)
 
 [Navegue pela dashboard](https://app.powerbi.com/view?r=eyJrIjoiOTYzODlhMGYtYzRlNC00YmVmLTg3ZDktNjJjZTYwNmE2NTk1IiwidCI6ImQyMGZiZjJiLTMwNWQtNGM2Yy04NmE5LTgwMTMxNmI1MzIzNyJ9&pageName=ReportSection403e47c009f174ce8ebf)
 ![Dash ITSA3](https://user-images.githubusercontent.com/117997008/202058236-98032583-b277-4a96-85e4-089b8ca5247e.png)
