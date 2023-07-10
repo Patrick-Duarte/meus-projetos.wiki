@@ -1,5 +1,11 @@
 # Projetos executados em PowerBi
 
+[Navegue pela dashboard](https://app.powerbi.com/view?r=eyJrIjoiZTU5MjgwNGItNjlhMi00MTk1LWE4NWQtYjk5ZmM4NjhkYThkIiwidCI6ImQyMGZiZjJiLTMwNWQtNGM2Yy04NmE5LTgwMTMxNmI1MzIzNyJ9)
+
+![Dashboard empresarial1](https://github.com/Patrick-Duarte/meus-projetos/assets/117997008/27a61166-2ccc-43d6-adeb-3fd77fad6c48)
+
+![Dashboard empresarial2](https://github.com/Patrick-Duarte/meus-projetos/assets/117997008/5f491926-b174-481c-8462-b763e11f4348)
+
 [Navegue pela dashboard](https://app.powerbi.com/view?r=eyJrIjoiMTg5ZGJkOWEtNmE1Yy00NDdmLTgyMjgtMDBhNjBkMDMyOTQ5IiwidCI6ImQyMGZiZjJiLTMwNWQtNGM2Yy04NmE5LTgwMTMxNmI1MzIzNyJ9&pageName=ReportSectiond0e640d11002b8c20520)
 ![Dash NETFLIX](https://user-images.githubusercontent.com/117997008/208165368-6ff8f1e1-7875-45f9-98d8-2fa72fc0558a.png)
 
